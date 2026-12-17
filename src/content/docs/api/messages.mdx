@@ -19,7 +19,7 @@ A message is a single text sent to one recipient. Its `status` moves from `queue
 | `id` | string | Unique ID, starting with `msg_` |
 | `to` | string | Recipient in E.164 format |
 | `body` | string | The text that was sent |
-| `status` | string | `queued`, `scheduled`, `sent`, `delivered`, `failed` or `canceled` |
+| `status` | string | `queued`, `scheduled`, `sent`, `delivered`, `failed` or `cancelled` |
 | `parts` | integer | How many segments the body used |
 | `send_at` | string or null | Scheduled time, if any |
 | `created_at` | string | ISO 8601 timestamp |
@@ -51,7 +51,7 @@ Sends a message now, or schedules it with `send_at`.
       -H "Content-Type: application/json" \
       -H "Idempotency-Key: 6f1c2b7e-order-1042" \
       -d '{
-        "to": "+15550100",
+        "to": "+447700900100",
         "body": "Your order #1042 is on its way.",
         "metadata": { "order_id": "1042" }
       }'
@@ -61,7 +61,7 @@ Sends a message now, or schedules it with `send_at`.
     ```js
     const message = await tw.messages.create(
       {
-        to: "+15550100",
+        to: "+447700900100",
         body: "Your order #1042 is on its way.",
         metadata: { order_id: "1042" },
       },
@@ -72,7 +72,7 @@ Sends a message now, or schedules it with `send_at`.
   <TabItem label="Python">
     ```python
     message = tw.messages.create(
-        to="+15550100",
+        to="+447700900100",
         body="Your order #1042 is on its way.",
         metadata={"order_id": "1042"},
         idempotency_key="6f1c2b7e-order-1042",
@@ -82,7 +82,7 @@ Sends a message now, or schedules it with `send_at`.
   <TabItem label="Go">
     ```go
     msg, err := client.Messages.Create(ctx, &tidewire.MessageParams{
-        To:       "+15550100",
+        To:       "+447700900100",
         Body:     "Your order #1042 is on its way.",
         Metadata: map[string]string{"order_id": "1042"},
     }, tidewire.WithIdempotencyKey("6f1c2b7e-order-1042"))
@@ -93,7 +93,7 @@ Sends a message now, or schedules it with `send_at`.
 ```json title="Response: 202 Accepted"
 {
   "id": "msg_9Hc2Lr7Qx",
-  "to": "+15550100",
+  "to": "+447700900100",
   "body": "Your order #1042 is on its way.",
   "status": "queued",
   "parts": 1,
@@ -188,7 +188,7 @@ Returns messages, newest first.
 
 <div class="endpoint"><span class="method delete">DELETE</span>/v1/messages/&#123;id&#125;</div>
 
-Cancels a message that hasn't been sent yet. Returns the message with `status` set to `canceled`.
+Cancels a message that hasn't been sent yet. Returns the message with `status` set to `cancelled`.
 
 <Aside type="caution">
   You can cancel until one minute before `send_at`. After that, the request returns `409` with the code `too_late_to_cancel`.

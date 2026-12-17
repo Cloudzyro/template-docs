@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-A message needs two things: a recipient in E.164 format (`+15550100`) and a body. Everything else is optional.
+A message needs two things: a recipient in E.164 format (`+447700900100`) and a body. Everything else is optional.
 
 ## Character limits
 
@@ -25,7 +25,7 @@ Templates keep wording consistent and make translations easy. Create one in the 
 
 ```json title="Request body"
 {
-  "to": "+15550100",
+  "to": "+447700900100",
   "template": "table_ready",
   "variables": { "name": "Jordan", "party_size": 4 }
 }
@@ -40,12 +40,12 @@ When you send a template, leave `body` out. Sending both returns `400` with the 
 Add `send_at` with an ISO 8601 time up to 30 days ahead. You can cancel a scheduled message until a minute before it's due.
 
 ```json
-{ "to": "+15550100", "body": "Reminder: your appointment is tomorrow at 9:30 AM.", "send_at": "2026-12-01T14:30:00Z" }
+{ "to": "+447700900100", "body": "Reminder: your appointment is tomorrow at 9:30am.", "send_at": "2026-12-01T09:30:00Z" }
 ```
 
 ## Quiet hours
 
-By default Tidewire holds marketing messages between 9 PM and 8 AM in the recipient's time zone and sends them the next morning. Transactional messages, such as sign-in codes, are never held.
+By default Tidewire holds marketing messages between 9pm and 8am in the recipient's time zone and sends them the next morning. Transactional messages, such as sign-in codes, are never held.
 
 :::danger[Consent is required]
 Only message people who agreed to hear from you. Tidewire records opt-outs automatically when someone replies STOP, and blocks further messages to that contact.

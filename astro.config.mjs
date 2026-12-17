@@ -11,6 +11,7 @@ export default defineConfig({
       description: site.description,
       logo: { src: "./src/assets/logo.svg", alt: `${site.productName} logo` },
       favicon: "/favicon.svg",
+      locales: { root: { label: "English", lang: "en-GB" } },
       social: site.social,
       customCss: [
         "@fontsource-variable/inter",

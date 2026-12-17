@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-The Tidewire API is organized around REST. It accepts JSON request bodies, returns JSON responses and uses standard HTTP status codes.
+The Tidewire API is organised around REST. It accepts JSON request bodies, returns JSON responses and uses standard HTTP status codes.
 
 ```text
 https://api.tidewire.example/v1
@@ -34,7 +34,7 @@ Error bodies always have the same shape:
   "error": {
     "type": "invalid_request",
     "code": "invalid_phone_number",
-    "message": "The number +1555 is not a valid E.164 phone number.",
+    "message": "The number +4477009 is not a valid E.164 phone number.",
     "param": "to"
   }
 }

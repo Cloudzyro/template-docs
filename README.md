@@ -34,7 +34,7 @@ pnpm preview    # serve the built site
 - **Site name, address, description, API version and social links:** `site.config.mjs`
 - **Pages:** Markdown and MDX files in `src/content/docs/`. Each folder is a sidebar group; set `sidebar.order` in a page's frontmatter to change its position. Sidebar groups and their labels are in `astro.config.mjs`.
 - **Landing page:** `src/content/docs/index.mdx`, with the illustration in `src/assets/hero.svg`.
-- **Colors and fonts:** `src/styles/theme.css`. The `:root` block is dark mode and `:root[data-theme="light"]` is light mode. The accent is `--sl-color-accent`.
+- **Colours and fonts:** `src/styles/theme.css`. The `:root` block is dark mode and `:root[data-theme="light"]` is light mode. The accent is `--sl-color-accent`.
 - **Logo and favicon:** `src/assets/logo.svg` and `public/favicon.svg`.
 - **Social card:** replace `public/og-image.png` (1200x630).
 - **Interface text** (such as the search label): `src/content/i18n/en.json`.

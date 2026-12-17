@@ -29,14 +29,14 @@ Contacts record who you message and whether they agreed to it. A contact that re
     curl https://api.tidewire.example/v1/contacts \
       -H "Authorization: Bearer $TIDEWIRE_API_KEY" \
       -H "Content-Type: application/json" \
-      -d '{"phone": "+15550100", "name": "Jordan Reyes", "consent": {"source": "checkout", "at": "2026-11-01T18:22:00Z"}}'
+      -d '{"phone": "+447700900100", "name": "Jordan Rees", "consent": {"source": "checkout", "at": "2026-11-01T18:22:00Z"}}'
     ```
   </TabItem>
   <TabItem label="JavaScript">
     ```js
     const contact = await tw.contacts.create({
-      phone: "+15550100",
-      name: "Jordan Reyes",
+      phone: "+447700900100",
+      name: "Jordan Rees",
       consent: { source: "checkout", at: "2026-11-01T18:22:00Z" },
     });
     ```
@@ -44,8 +44,8 @@ Contacts record who you message and whether they agreed to it. A contact that re
   <TabItem label="Python">
     ```python
     contact = tw.contacts.create(
-        phone="+15550100",
-        name="Jordan Reyes",
+        phone="+447700900100",
+        name="Jordan Rees",
         consent={"source": "checkout", "at": "2026-11-01T18:22:00Z"},
     )
     ```
@@ -53,8 +53,8 @@ Contacts record who you message and whether they agreed to it. A contact that re
   <TabItem label="Go">
     ```go
     contact, err := client.Contacts.Create(ctx, &tidewire.ContactParams{
-        Phone:   "+15550100",
-        Name:    "Jordan Reyes",
+        Phone:   "+447700900100",
+        Name:    "Jordan Rees",
         Consent: tidewire.Consent{Source: "checkout", At: "2026-11-01T18:22:00Z"},
     })
     ```
@@ -64,8 +64,8 @@ Contacts record who you message and whether they agreed to it. A contact that re
 ```json title="Response: 201 Created"
 {
   "id": "ctc_51Bf0Kp",
-  "phone": "+15550100",
-  "name": "Jordan Reyes",
+  "phone": "+447700900100",
+  "name": "Jordan Rees",
   "status": "subscribed",
   "tags": [],
   "created_at": "2026-11-01T18:22:04Z"

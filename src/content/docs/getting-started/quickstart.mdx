@@ -52,7 +52,7 @@ This guide takes you from a new account to a delivered message. You'll use a **t
        curl https://api.tidewire.example/v1/messages \
          -H "Authorization: Bearer $TIDEWIRE_API_KEY" \
          -H "Content-Type: application/json" \
-         -d '{"to": "+15550100", "body": "Hello from Tidewire"}'
+         -d '{"to": "+447700900100", "body": "Hello from Tidewire"}'
        ```
      </TabItem>
      <TabItem label="JavaScript">
@@ -61,7 +61,7 @@ This guide takes you from a new account to a delivered message. You'll use a **t
 
        const tw = new Tidewire(process.env.TIDEWIRE_API_KEY);
        const message = await tw.messages.create({
-         to: "+15550100",
+         to: "+447700900100",
          body: "Hello from Tidewire",
        });
        console.log(message.id);
@@ -73,7 +73,7 @@ This guide takes you from a new account to a delivered message. You'll use a **t
        import tidewire
 
        tw = tidewire.Client(os.environ["TIDEWIRE_API_KEY"])
-       message = tw.messages.create(to="+15550100", body="Hello from Tidewire")
+       message = tw.messages.create(to="+447700900100", body="Hello from Tidewire")
        print(message.id)
        ```
      </TabItem>
@@ -81,7 +81,7 @@ This guide takes you from a new account to a delivered message. You'll use a **t
        ```go
        client := tidewire.NewClient(os.Getenv("TIDEWIRE_API_KEY"))
        msg, err := client.Messages.Create(ctx, &tidewire.MessageParams{
-           To:   "+15550100",
+           To:   "+447700900100",
            Body: "Hello from Tidewire",
        })
        if err != nil {
@@ -92,12 +92,12 @@ This guide takes you from a new account to a delivered message. You'll use a **t
      </TabItem>
    </Tabs>
 
-5. **Check the result.** You'll get `202 Accepted` with the new message. In test mode, the number `+15550100` always delivers within a second.
+5. **Check the result.** You'll get `202 Accepted` with the new message. In test mode, the number `+447700900100` always delivers within a second.
 
 </Steps>
 
 <Aside type="tip" title="Test numbers">
-  Use `+15550100` for a delivered message, `+15550101` for a failure and `+15550102` for a message that stays queued. They only work with test keys.
+  Use `+447700900100` for a delivered message, `+447700900101` for a failure and `+447700900102` for a message that stays queued. They only work with test keys.
 </Aside>
 
 ## Next steps

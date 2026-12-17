@@ -9,7 +9,7 @@ sidebar:
 
 - **New:** `send_at` lets you schedule messages up to 30 days ahead.
 - **New:** `DELETE /v1/messages/{id}` cancels scheduled messages.
-- **Changed:** `status` on messages can now be `scheduled` or `canceled`. Code that only expects the old values should be updated before upgrading.
+- **Changed:** `status` on messages can now be `scheduled` or `cancelled`. Code that only expects the old values should be updated before upgrading.
 
 ## 2026-04-15
 

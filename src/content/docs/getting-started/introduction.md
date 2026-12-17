@@ -1,13 +1,13 @@
 ---
 title: Introduction
-description: What Tidewire is, how the API is organized and where to go next.
+description: What Tidewire is, how the API is organised and where to go next.
 sidebar:
   order: 1
 ---
 
 Tidewire is a messaging API for sending text messages and receiving delivery events. You talk to it over HTTPS with JSON, from any language, and it tells your app what happened to every message through webhooks.
 
-## How the API is organized
+## How the API is organised
 
 The API is built around a few resources:
 
